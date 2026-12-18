@@ -43,6 +43,7 @@
 
 <img alt="c" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
 <img alt="cplusplus" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
+<img alt="csharp" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg">
 <img alt="python" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
 <img alt="matlab" height="50" width="60" src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png">
 <img alt="CUDA" title="NVIDIA CUDA" height="50" width="60" src="https://cdn.simpleicons.org/nvidia/76B900">
